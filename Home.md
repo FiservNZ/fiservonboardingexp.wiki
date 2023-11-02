@@ -1,7 +1,8 @@
 # Welcome to Fiserv Onboarding Experience
 
+Fiserv Onboarding Experience is an employee onboarding app designed to revolutionise how new team members integrate seamlessly into the company. With a gamified approach, this app offers rewarding experience, empowering employees with Read, Watch, and Quiz Tasks.
 
-### We talk about the app here
+The app also allows the employees to generate a personalised PDF introduction sent directly to colleagues. Unlock themes and profile icons through levelling up, making the onboarding journey not just informative, but engaging and fun.
 
 ### Insert Table of Contents here
 
