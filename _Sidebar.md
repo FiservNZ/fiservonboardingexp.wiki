@@ -7,6 +7,7 @@
   * Software Version & Dependencies
   * API
 * User Documentation
+  * End-User Manual
   * System Admin Management 
   * Maintenance and help guide
 
