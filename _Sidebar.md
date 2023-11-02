@@ -1,8 +1,8 @@
 * [Home](https://github.com/MichaelCalbay/fiservonboardingexp/wiki)
 * [Software Decisions & Considerations](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Decisions-&-Considerations)
 * Systems Documentation 
-  * UX Design
   * Software Architecture Design
+  * UX/UI Design
   * Quality Assurance
   * Software Version & Dependencies
   * API
