@@ -5,4 +5,6 @@
 
 ### Insert Table of Contents here
 
-### Operating System Compatibility
+### Mobile Operating System Compatibility
+
+### Languages & Technologies Used
