@@ -23,7 +23,7 @@ On this page, we present our training plan which is designed to equip team membe
 	* Click on the “Build APK” button.<br>
 ![Screenshot of VS Code hotkey result](https://github.com/MichaelCalbay/fiservonboardingexp/blob/master/assets/images/Build_APK.png?raw=true)
 
-	* The IDE will compile the code, and install the application on a local folder, and you can share this APK file for the new employee to use.
+	* The IDE will compile the code, and install the application on a local folder, and you can share this APK file for the new employee to use.<br>
 ![Screenshot of VS Code hotkey result](https://github.com/MichaelCalbay/fiservonboardingexp/blob/master/assets/images/Build_Successfully.png?raw=true)
     
      Click [here](https://docs.flutter.dev/deployment/android) to view more detail of releasing an Android app.
