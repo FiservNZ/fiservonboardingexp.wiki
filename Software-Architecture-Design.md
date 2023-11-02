@@ -35,4 +35,33 @@ _The navigation bar offers easy access to different sections of the application.
 * Colleagues
 * Modules
 
+Settings Page
+* Change password
+* App customization
+* Logout
+
+Profile Page
+* User icon customization
+* EXP and name display
+* Send introduction to colleagues
+
+Modules
+
+_In the modules section, new employees are able to select a module that contains the following tasks._
+* Reading Tasks
+* Watching Tasks
+* Quiz Tasks
+
+***
+
+### Key Design Decisions
+
+Firebase Backend Integration
+
+> We decided to integrate firebase as the backend for our application. Firebase provides a scalable and real-time database solution which provides data synchronization across devices. This allows the team to focus on delivering a responsive and interactive onboarding experience.
+
+Component-Based Architecture
+
+> We are using Android’s native components and Firebase’s Realtime database and firestore. This ensures ease of maintenance, enabling us to update individual components independently and efficiently.
+
 
