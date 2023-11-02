@@ -1,7 +1,7 @@
 ## Color Schemes and UI/UX Components
 
 ### Primary Colour
-*     FiservColor (0xFFFF66000)
+     FiservColor (0xFFFF66000)
 * Secondary Colour: black87
 * Text colours: White or Black depending on the background color.
 
