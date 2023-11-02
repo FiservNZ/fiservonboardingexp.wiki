@@ -1,7 +1,7 @@
 On this page, we present the strategic decisions and essential factors guiding the development of the Fiserv onboarding app, influenced by the valuable feedback and input from our client, Fiserv.<br><br> 
 
 **Flutter Software Development Kit and Dart language**
-1.	**Team Member Expertise:** One of our team members had prior experience with Flutter, making them a valuable source of guidance and support for the team.** 
+1.	**Team Member Expertise:** One of our team members had prior experience with Flutter, making them a valuable source of guidance and support for the team.
 2.	**Hot Reload Efficiency:** Flutter's hot reload accelerates development by enabling instant code changes without full recompilation.
 3.	**Strong Community:** Flutter's rich community support simplifies learning and troubleshooting.
 4.	**Streamlined Setup:** Flutter offers a more straightforward and efficient development environment compared to React Native.<br><br> 
