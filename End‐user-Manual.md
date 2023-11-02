@@ -1,5 +1,5 @@
 > [!NOTE]
-> Please refer to the user_manual file in the zip file.
+> Please refer to the updated_manual.docx file in zip file.
 
 ### Introduction
 
