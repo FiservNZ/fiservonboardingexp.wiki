@@ -5,6 +5,8 @@
 * Secondary Colour: black87
 * Text colours: White or Black depending on the background color.
 
+***
+
 ###  _Light Mode_
 **Background**
 
