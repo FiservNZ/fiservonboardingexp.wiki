@@ -6,11 +6,11 @@ Primary Colour: FiservColor (0xFFFF66000)
 Secondary Colour: black87
 Text colours: White or Black depending on the background color.
 
-> _Light Mode_: 
->                                       Background: Color(0xFFe9e9e9)
->                                       Nav/App Bar: Color(0xFFfafafc)
->                                       Tiles: Color(0xFFfefefe)
->  		                        Font color: Black / Fiserv color
+ _Light Mode_: 
+*                                        Background: Color(0xFFe9e9e9)
+*                                        Nav/App Bar: Color(0xFFfafafc)
+*                                        Tiles: Color(0xFFfefefe)
+*   		                         Font color: Black / Fiserv color
 
 
 _Dark Mode_: 
