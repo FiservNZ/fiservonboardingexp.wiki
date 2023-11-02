@@ -1,1 +1,1 @@
-* [Home](https://pages.github.com/).
+* [Home](https://pages.github.com/)
