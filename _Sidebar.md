@@ -7,7 +7,7 @@
   * Software Version & Dependencies
   * API
 * User Documentation
-  * End-user Manual(https://github.com/MichaelCalbay/fiservonboardingexp/wiki/End%E2%80%90user-Manual)
+  * [End-user Manual](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/End%E2%80%90user-Manual)
   * System Admin Management 
   * Maintenance and help guide
 
