@@ -59,6 +59,6 @@
   Flutter plugin for making HTTP requests, providing a simplified API.<br>
   * video_player: ^2.7.1<br>
   Flutter library for playing videos in Flutter applications.<br>
-  * ``logger: ^2.0.0<br>
+  * logger: ^2.0.0<br>
   Flutter plugin for logging messages.<br>
 
