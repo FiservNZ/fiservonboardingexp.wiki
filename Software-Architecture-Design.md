@@ -7,7 +7,8 @@ The Fiserv onboarding application is composed of several key components, each re
 
 ### Component Breakdown
 
-Teaser Page
+> Teaser Page
+
 * First launch of the application, users are greeted with a teaser page that provides an overview of the company.
 
 Help Page
