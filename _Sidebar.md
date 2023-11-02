@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/MichaelCalbay/fiservonboardingexp/wiki)
 * [**Software Decisions & Considerations**](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Decisions-&-Considerations)
-* **Systems Documentation **
+* **Systems Documentation**
   * [Software Architecture Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Architecture-Design)
   * [UI/UX Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/UI%E2%80%90UX-Design)
   * [Quality Assurance](https://github.com/KT5334/fiservonboardingexp/wiki/Quality-Assurance)
