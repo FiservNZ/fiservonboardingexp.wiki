@@ -23,13 +23,13 @@
 ### _Dark Mode_
 **Background color**
 
-    Color(0xFF000000)
+    Color.fromARGB(255, 27, 27, 27)
 **Nav/App Bar**
 
-    Color(0xFF111211)
+    Colors.black
 **Tiles**
 
-    Color(0xFF1b1b1d)
+    Colors.black87
 * Font color: White / Fiserv color
 
 ### _Typography_
@@ -42,3 +42,17 @@
     FontWeight.bold
 * Header: 27 
 * Body: 18 
+
+
+***
+
+## Official Guidelines for Android and iOS
+
+_Google Play Store (Android)_
+> https://play.google.com/about/developer-content-policy/
+
+_App Store (Apple)_
+> https://developer.apple.com/app-store/review/guidelines/
+
+
+
