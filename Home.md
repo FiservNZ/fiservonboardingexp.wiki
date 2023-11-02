@@ -1,4 +1,4 @@
-# Welcome to Fiserv Onboarding Experience
+## Welcome to Fiserv Onboarding Experience
 
 Fiserv Onboarding Experience is an employee onboarding app designed to revolutionise how new team members integrate seamlessly into the company. With a gamified approach, this app offers rewarding experience, empowering employees with Read, Watch, and Quiz Tasks.
 
@@ -6,7 +6,7 @@ The app also allows the employees to generate a personalised PDF introduction se
 <br>
 <br>
 
-### Technologies Used:
+## Technologies Used:
 [[ https://dart.dev/assets/img/shared/dart/logo+text/horizontal/white.svg | height = 30px ]] <br>
 An open-source, Object-Oriented Programming language developed by google. Known for its simplicity and flexibility, used primarily for building web, mobile, and server applications. <br><br>
 
@@ -31,7 +31,7 @@ Visual Studio Code is a free, open-source code editor developed by Microsoft. Hi
 > * [Android Studio](https://developer.android.com/studio/intro) 
 > * [Visual Studio Code](https://code.visualstudio.com/docs)
 
-### Definition of Done
+## Definition of Done
 Here is the checklist for the Definition of Done (DoD). This checklist outlines the criteria that must be met to ensure the completion and quality of user stories in our project.<br><br>
 
 * Achieved when all acceptance tests associated with the task or user story have been executed, and they have passed without any critical issues.  
