@@ -5,7 +5,7 @@
 * Secondary Colour: black87
 * Text colours: White or Black depending on the background color.
 
-###  _Light Mode_: 
+###  _Light Mode_
 Background
       Color(0xFFe9e9e9)
 Nav/App Bar
@@ -15,7 +15,7 @@ Tiles
 * Font color: Black / Fiserv color
 
 
-### _Dark Mode_: 
+### _Dark Mode_
 Background color
      Color(0xFF000000)
 Nav/App Bar
@@ -24,7 +24,7 @@ Tiles
      Color(0xFF1b1b1d)
 * Font color: White / Fiserv color
 
-### _Typography_:
+### _Typography_
 
 Font style 
      GoogleFonts.quicksand
