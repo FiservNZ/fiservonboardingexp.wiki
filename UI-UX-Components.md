@@ -34,7 +34,7 @@
 
 ### _Typography_
 
-**Font style **
+**Font style**
 
     GoogleFonts.quicksand
 **Font weight**
