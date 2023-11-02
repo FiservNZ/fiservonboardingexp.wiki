@@ -20,7 +20,8 @@ _Dark Mode_:
 * Font color: White / Fiserv color
 
 Typography
-*            Font style: GoogleFonts.quicksand
+*Font style: 
+*            GoogleFonts.quicksand
 * Font weight: FontWeight.bold
 * Header: 27 
 * Body: 18 
