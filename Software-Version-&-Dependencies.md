@@ -1,5 +1,12 @@
+**Android sdk in Android Studio:** 12.0 (S) 
+
+**Flutter SDK in VS code:** >=2.19.4 <3.0.0 
+
+**Dart:** v3.68.1 
+
+**Flutter:** v3.68.0 
+
 **Dependencies:**<br>
-  flutter:<br>
     sdk: flutter<br>
   * cupertino_icons: ^1.0.2<br>
   Flutter's iOS-style icon set, used for iOS-style application icons.<br>
