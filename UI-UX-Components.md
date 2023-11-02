@@ -6,11 +6,11 @@
 * Text colours: White or Black depending on the background color.
 
 ###  _Light Mode_
-Background
+* Background
       Color(0xFFe9e9e9)
-Nav/App Bar
+* Nav/App Bar
      Color(0xFFfafafc)
-Tiles
+* Tiles
      Color(0xFFfefefe)
 * Font color: Black / Fiserv color
 
