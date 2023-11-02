@@ -11,7 +11,7 @@
     Color(0xFFe9e9e9)
 **Nav/App Bar**
 
-**    Color(0xFFfafafc)**
+    Color(0xFFfafafc)
 **Tiles**
 
     Color(0xFFfefefe)
