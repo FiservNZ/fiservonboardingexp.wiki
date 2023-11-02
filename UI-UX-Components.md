@@ -20,6 +20,7 @@ _Dark Mode_:
 * Font color: White / Fiserv color
 
 _Typography_:
+
 Font style: 
 *            GoogleFonts.quicksand
 * Font weight: FontWeight.bold
