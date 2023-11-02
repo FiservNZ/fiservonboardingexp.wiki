@@ -1,9 +1,7 @@
 Welcome to Fiserv Onboarding Experience
+**We talk about the app here**
 
 
-Getting Started
-***
-Getting Started
-***
-Getting Started
-***
+**Insert Table of Contents here**
+
+**Operating System Compatibility**
