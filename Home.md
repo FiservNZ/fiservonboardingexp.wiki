@@ -7,8 +7,16 @@ The app also allows the employees to generate a personalised PDF introduction se
 <br>
 
 
-[[ http://url.to/image.png | height = 30px ]]
-[[ http://url.to/image.png | height = 30px ]]
+[[ https://firebase.google.com/static/images/brand-guidelines/logo-built_white.png | height = 30px ]] <br>
+
+[[ https://dart.dev/assets/img/shared/dart/logo+text/horizontal/white.svg | height = 30px ]] <br>
+
+[[ https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Android_Studio_icon_%282023%29.svg/2048px-Android_Studio_icon_%282023%29.svg.png | height = 30px ]] <br>
+
+[[ https://source.android.com/static/docs/setup/images/Android_symbol_green_RGB.png | height = 30px ]] <br>
+
+[[ https://code.visualstudio.com/assets/images/code-stable.png | height = 30px ]] <br>
+
 
 
 ### Definition of Done
