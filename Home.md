@@ -7,7 +7,7 @@ The app also allows the employees to generate a personalised PDF introduction se
 <br>
 
 
-### Definition of Done<br><br>
+### Definition of Done
 Here is the checklist for the Definition of Done (DoD). This checklist outlines the criteria that must be met to ensure the completion and quality of user stories in our project.<br><br>
 
 * Achieved when all acceptance tests associated with the task or user story have been executed, and they have passed without any critical issues.  
