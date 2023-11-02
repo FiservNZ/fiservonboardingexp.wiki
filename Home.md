@@ -7,6 +7,10 @@ The app also allows the employees to generate a personalised PDF introduction se
 <br>
 
 
+[[ http://url.to/image.png | height = 30px ]]
+[[ http://url.to/image.png | height = 30px ]]
+
+
 ### Definition of Done
 Here is the checklist for the Definition of Done (DoD). This checklist outlines the criteria that must be met to ensure the completion and quality of user stories in our project.<br><br>
 
