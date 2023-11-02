@@ -1,1 +1,1 @@
-[Client Accepted Deliverables](./Client Accepted Deliverables)
+[Client Accepted Deliverables](./Deliverables)
