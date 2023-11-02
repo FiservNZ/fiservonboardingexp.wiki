@@ -1,4 +1,4 @@
-<br>In this page, we outline our strategic decisions and key considerations for the development of the Fiserv onboarding app.<br> 
+<br>In this page, we outline our strategic decisions and key considerations for the development of the Fiserv onboarding app.<br> <br> 
 
 **Flutter Software Development Kit and Dart language**
 1.	**Team Expertise:** A team member's Flutter experience ensures efficient problem-solving and project guidance.
