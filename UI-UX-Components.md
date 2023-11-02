@@ -22,7 +22,7 @@ _Dark Mode_:
 _Typography_:
 
 Font style 
-*  GoogleFonts.quicksand
+*   GoogleFonts.quicksand
 * Font weight: FontWeight.bold
 * Header: 27 
 * Body: 18 
