@@ -2,7 +2,7 @@
 * [Software Decisions & Considerations](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Decisions-&-Considerations)
 * Systems Documentation 
   * Software Architecture Design
-  * UX/UI Design
+  * UI/UX Design
   * Quality Assurance
   * Software Version & Dependencies
   * API
