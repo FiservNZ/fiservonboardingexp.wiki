@@ -3,7 +3,7 @@
 This onboarding application is designed exclusively for new employees at Fiserv. It is accessible on all Android devices and is intended to provide a structured and engaging learning experience. We have gamified the onboarding process to enhance the engagement of new employees, allowing them to prepare for their first day, up to the ninetieth day. With daily and weekly tasks that can be tracked, our application ensures they stay on course to complete their tasks.
 
 ***
-
+ 
 ### User Registration
 
 As a new employee, you will be given a new account before you start your onboarding.
@@ -12,6 +12,8 @@ As a new employee, you will be given a new account before you start your onboard
 
 On the top right of the screen (application bar), press the ‘Settings’ option, and it will direct you to the settings page. Click on ‘Change password’ and enter your registered email on the Fiserv Application to reset your password.
 
+***
+ 
 ### Application Interface
 
 > First-Time Login / Teaser Screen
@@ -52,10 +54,14 @@ Simply click 'Themes' to be directed to the themes page, choose your preferred t
 
 _Disclaimer: light/dark mode is considered a standalone theme; it will override the theme if chosen. There are no light/dark versions of a theme. _
 
+***
+ 
 ### FAQs
 
 You can navigate to the FAQ page by simply clicking ‘ ’ this button on the top right of the screen, then click on ‘FAQ’ which will direct you to the FAQ page. If you click on a question, it will expand, providing you with a detailed explanation.
 
+***
+ 
 ### Onboarding
 
 > General Checklist
@@ -70,6 +76,8 @@ Simply click on ‘Modules’ located at the center-bottom of the screen and com
 
 Within the modules, you'll encounter quiz tasks, and gain exp after completing them. 
 
+***
+ 
 ### Reward System
 
 > Experience
@@ -83,6 +91,8 @@ Earn experience to unlock themes and icons. You'll gain access to a new theme ev
 > Ranking System
 
 At levels 3, 6, and 9, you'll attain a new ranking, which will be displayed at the center-top of your screen!
+
+***
 
 ### Contact and Support
 
