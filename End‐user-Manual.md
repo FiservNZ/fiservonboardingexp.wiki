@@ -1,5 +1,5 @@
 > [!NOTE]
-> The following section is incomplete. Please refer to the [file link] for the documentation.
+> The following section is incomplete. Please refer to the [End-user manual](https://github.com/MichaelCalbay/fiservonboardingexp/blob/master/assets/UserManual_updated.docx) file for the documentation.
 
 ### Introduction
 
