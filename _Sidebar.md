@@ -1,3 +1,3 @@
 * [Home](https://pages.github.com/)
-- Development Tools
+* Development Tools
 - [Home](https://pages.github.com/)
