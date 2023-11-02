@@ -8,6 +8,8 @@
   * Quality Assurance
   * Software Version & Dependencies
   * API
+* User Documentation
+  * System Admin Management 
   * Maintenance and help guide
 
 
