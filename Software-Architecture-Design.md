@@ -1,5 +1,5 @@
 > [!NOTE]
-> The following section is incomplete. Please refer to the [Software Architecture Design](https://github.com/MichaelCalbay/fiservonboardingexp/blob/master/assets/FinalSystem.pdf) for the documentation.
+> The following section is incomplete. Please refer to the [Software Architecture Design](https://github.com/MichaelCalbay/fiservonboardingexp/blob/master/assets/FinalSystem.pdf) file for the documentation.
 
 ### High-Level Overview
 
