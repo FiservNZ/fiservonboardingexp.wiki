@@ -6,6 +6,7 @@
   * UX Design
   * Software Architecture Design
   * Quality Assurance
+  * Software Version & Dependencies
   * API
   * Maintenance and help guide
 
