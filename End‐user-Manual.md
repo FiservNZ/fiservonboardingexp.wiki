@@ -1,3 +1,6 @@
+> [!NOTE]
+> Please refer to the user_manual file in the zip file.
+
 ### Introduction
 
 This onboarding application is designed exclusively for new employees at Fiserv. It is accessible on all Android devices and is intended to provide a structured and engaging learning experience. We have gamified the onboarding process to enhance the engagement of new employees, allowing them to prepare for their first day, up to the ninetieth day. With daily and weekly tasks that can be tracked, our application ensures they stay on course to complete their tasks.
