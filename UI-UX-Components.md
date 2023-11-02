@@ -8,7 +8,7 @@
 ###  _Light Mode_
 Background
 
-         Color(0xFFe9e9e9)
+    Color(0xFFe9e9e9)
 Nav/App Bar
          Color(0xFFfafafc)
 Tiles
