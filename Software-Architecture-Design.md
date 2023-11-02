@@ -1,3 +1,6 @@
+> [!NOTE]
+> Please refer to the file in zip folder.
+
 ### High-Level Overview
 
 The Fiserv onboarding application is composed of several key components, each responsible for specific functions. These components work together to provide a pleasant onboarding experience for the new employees in Fiserv. 
