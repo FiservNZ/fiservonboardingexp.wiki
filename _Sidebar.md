@@ -3,13 +3,13 @@
 * Systems Documentation 
   * [Software Architecture Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Architecture-Design)
   * [UI/UX Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/UI%E2%80%90UX-Design)
-  * Quality Assurance
-  * Software Version & Dependencies
-  * API
+  * [Quality Assurance](https://github.com/KT5334/fiservonboardingexp/wiki/Quality-Assurance)
+  * [Software Version & Dependencies](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Version-&-Dependencies)
+  * [API](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/API)
 * User Documentation
   * [End-user Manual](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/End%E2%80%90user-Manual)
-  * System Admin Management 
-  * Maintenance and help guide
+  * [System Admin Management](https://github.com/KT5334/fiservonboardingexp/wiki/System-Admin-Management)
+  * [Maintenance and help guide](https://github.com/KT5334/fiservonboardingexp/wiki/Maintenance-and-Help-guide)
 
 
 
