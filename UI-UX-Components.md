@@ -19,8 +19,8 @@ _Dark Mode_:
 * Tiles: Color(0xFF1b1b1d)
 * Font color: White / Fiserv color
 
-Typography
-*Font style: 
+_Typography_:
+Font style: 
 *            GoogleFonts.quicksand
 * Font weight: FontWeight.bold
 * Header: 27 
