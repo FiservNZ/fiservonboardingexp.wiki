@@ -7,28 +7,28 @@
 
 ###  _Light Mode_: 
 Background
-*     Color(0xFFe9e9e9)
+     Color(0xFFe9e9e9)
 Nav/App Bar
-*     Color(0xFFfafafc)
+     Color(0xFFfafafc)
 Tiles
-*     Color(0xFFfefefe)
+     Color(0xFFfefefe)
 * Font color: Black / Fiserv color
 
 
 ### _Dark Mode_: 
 Background color
-*     Color(0xFF000000)
+     Color(0xFF000000)
 Nav/App Bar
-*     Color(0xFF111211)
+     Color(0xFF111211)
 Tiles
-*     Color(0xFF1b1b1d)
+     Color(0xFF1b1b1d)
 * Font color: White / Fiserv color
 
 ### _Typography_:
 
 Font style 
-*     GoogleFonts.quicksand
+     GoogleFonts.quicksand
 Font weight
-*     FontWeight.bold
+     FontWeight.bold
 * Header: 27 
 * Body: 18 
