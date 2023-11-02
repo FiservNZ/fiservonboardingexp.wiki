@@ -11,24 +11,25 @@ The Fiserv onboarding application is composed of several key components, each re
 
 * First launch of the application, users are greeted with a teaser page that provides an overview of the company.
 
-Help Page
+> Help Page
+
 * After the teaser page, users are directed to the help page that provides information on how to navigate through the application.
 
-Home
+> Home
 
 _The home page serves as the central hub of the application._
 * Experience (EXP) bar to track users’ progression.
 * User icon display
 * Horizontally scrollable panel showing achievements.
 
-Application Bar
+> Application Bar
  
 _The application bar is displayed throughout the app on most screens that provides quick access to various sections of the application._
 * Navigation Bar (Teaser, Help Page, FAQ, Settings)
 * User ranking display
 * User Icon
 
-Navigation Bar
+> Navigation Bar
  
 _The navigation bar offers easy access to different sections of the application._
 * Home
@@ -37,17 +38,18 @@ _The navigation bar offers easy access to different sections of the application.
 * Colleagues
 * Modules
 
-Settings Page
+> Settings Page
+
 * Change password
 * App customization
 * Logout
 
-Profile Page
+> Profile Page
 * User icon customization
 * EXP and name display
 * Send introduction to colleagues
 
-Modules
+> Modules
 
 _In the modules section, new employees are able to select a module that contains the following tasks._
 * Reading Tasks
@@ -66,7 +68,7 @@ Component-Based Architecture
 
 > We are using Android’s native components and Firebase’s Realtime database and firestore. This ensures ease of maintenance, enabling us to update individual components independently and efficiently.
 
-Data Flow
+> Data Flow
 
 _Firebase serves as our backend, which facilitates storing data and synchronization across users. When a user interacts with the application, data flows in the following manner._
 * User interacts with a feature and triggers an event within the application.
@@ -75,7 +77,7 @@ _Firebase serves as our backend, which facilitates storing data and synchronizat
 * Changes are synchronized in real-time with all devices.
 * The application updates the user interface to reflect the changes that are necessary.
 
-Security Considerations
+> Security Considerations
 
 _When handling user data and authentication, the key security measures include the following:_
 * Firebase authentication for secure user login and authentication.
@@ -83,7 +85,7 @@ _When handling user data and authentication, the key security measures include t
 * Encryption of sensitive data during transmission and rest.
 * Regular security audits and updates to address potential vulnerabilities.
 
-Error Handling and Logging
+> Error Handling and Logging
 
 _To ensure a reliable application, we implemented a comprehensive error handling strategy._
 * A colleagues page, that contains contact information for IT support or colleagues
@@ -95,33 +97,33 @@ _To ensure a reliable application, we implemented a comprehensive error handling
 
 The onboarding application utilizes Firebase as the backend database. 
 
-User Profiles
+> User Profiles
 
 * Maintain user profile collection to store user-specific information such as the users name, first time login, exp, level, position, icon, theme etc.
 * A collection of achievements, checklist, and tasks are integrated into each user to help personalize the user experience and track progression.
 
-Achievements
+> Achievements
 
 * The achievement collection tracks the milestones and achievements that the user has achieved during the onboarding process.
 * Each achievement contains the name, EXP for each achievement, and hour/s it takes to complete.
 
-Modules and Tasks
+> Modules and Tasks
 
 * Modules are organized into a collection which contains a series of tasks.
 * There are four modules (Compliance, Customs & Culture, Health & Safety, Orientation).
 * Each module contains a collection of quiz, read, and watch tasks.
 
-User Progress
+> User Progress
 
 * To monitor the user progression, we track the completion status for each task that holds a certain amount of EXP.
 * This collection allows us to calculate and display the user level and EXP on firebase and to display to the user to track their progression.
 
-Settings and Preferences
+> Settings and Preferences
 
 * User settings and preferences like theme selections and password changes are also stored within firebase.
 * This ensures that user-specific configurations are updated consistently.
 
-Security Rules
+> Security Rules
 
 * Firebase security rules are used to enforce access control and data validation.
 
