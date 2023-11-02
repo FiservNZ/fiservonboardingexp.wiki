@@ -7,6 +7,3 @@
 [[ https://dart.dev/assets/img/shared/dart/logo+text/horizontal/white.svg | height = 50px ]]
 
 [[ https://code.visualstudio.com/assets/images/code-stable.png | height = 50px ]]
-
-
-### [Google](https://www.google.com/)
