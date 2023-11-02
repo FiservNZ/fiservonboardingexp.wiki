@@ -14,13 +14,13 @@
 
 
 _Dark Mode_: 
-*                                      Background color: Color(0xFF000000)
-*                                      Nav/App Bar: Color(0xFF111211)
-*                                      Tiles: Color(0xFF1b1b1d)
-* 		                     Font color: White / Fiserv color
+* Background color: Color(0xFF000000)
+* Nav/App Bar: Color(0xFF111211)
+* Tiles: Color(0xFF1b1b1d)
+* Font color: White / Fiserv color
 
 Typography
-*                                      Font style: GoogleFonts.quicksand
-*                                      Font weight: FontWeight.bold
-*                                      Header: 27 
-*                                      Body: 18 
+* Font style: GoogleFonts.quicksand
+* Font weight: FontWeight.bold
+* Header: 27 
+* Body: 18 
