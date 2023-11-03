@@ -2,7 +2,7 @@
 * [**Software Decisions & Considerations**](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Decisions-&-Considerations)
 * **Systems Documentation**
   * [Software Architecture Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Architecture-Design)
-  * [UI/UX Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/UI%E2%80%90UX-Design)
+  * [UI/UX Design](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/UI-UX-Components)
   * [Quality Assurance](https://github.com/KT5334/fiservonboardingexp/wiki/Quality-Assurance)
   * [Software Version & Dependencies](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Software-Version-&-Dependencies)
   * [Training Plan](https://github.com/MichaelCalbay/fiservonboardingexp/wiki/Training-Plan)
